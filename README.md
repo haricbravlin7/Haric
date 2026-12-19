@@ -53,6 +53,8 @@ My interests span **software engineering, artificial intelligence and machine le
 
 Through projects such as [SugarRush](https://github.com/Andy02062006/Sugarush) and [LifeOS Agent](https://github.com/Janshafin/lifeos_agent), I'm exploring AI-powered healthcare assistance, contextual risk prediction, language-model agents, and reinforcement learning environments.
 
+With [FixRelay](https://github.com/haricbravlin7/fixrelay), I explored how Stellar smart contracts can reward both open-source contributors and independent reviewers.
+
 - **Software Engineering:** Applying programming fundamentals, problem-solving, modular design, and maintainable coding practices.
 - **AI / ML Engineering:** Exploring machine learning, generative AI, LLM APIs, reinforcement learning, and model evaluation.
 - **Full Stack Development:** Building application experiences with modern frontend frameworks, backend services, REST APIs, and databases.
