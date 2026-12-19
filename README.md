@@ -246,6 +246,30 @@ The environment emphasizes decisions involving named people, concrete timelines,
 
 </details>
 
+
+<details>
+<summary><strong>03. FixRelay</strong> · Stellar Escrow for Open-Source Fixes and Reviews</summary>
+
+### Project Overview
+
+[**FixRelay — Repository**](https://github.com/haricbravlin7/fixrelay) · [**Demo**](https://youtu.be/MzMSbNMy8Xw)
+
+FixRelay gives open-source maintainers a way to pay for both a bug fix and its independent review. A maintainer funds a Soroban escrow, assigns a fixer and a separate reviewer, and sets the reward split. The review is tied to an exact revision: a failed review blocks payout, and approval of a passing replacement unlocks both rewards in one Stellar transaction.
+
+### Engineering Highlights
+
+- Separated maintainer, fixer, and reviewer roles. Review is a human attestation, not automated CI verification.
+- Verified an atomic payout on Stellar testnet: 8 test XLM to the fixer and 2 to the reviewer.
+- Passed 9 automated tests across the Rust contract and Node.js dashboard.
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Stellar testnet, Soroban, Rust, Stellar JavaScript SDK, Node.js |
+| **Hackathon** | Submitted to Stellar Hacks: Full Orbit via DoraHacks |
+| **License** | MIT |
+
+</details>
+
 ---
 
 ## 05. Experience
