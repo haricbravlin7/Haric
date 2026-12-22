@@ -53,7 +53,7 @@ My interests span **software engineering, artificial intelligence and machine le
 
 Through projects such as [SugarRush](https://github.com/Andy02062006/Sugarush) and [LifeOS Agent](https://github.com/Janshafin/lifeos_agent), I'm exploring AI-powered healthcare assistance, contextual risk prediction, language-model agents, and reinforcement learning environments.
 
-With [FixRelay](https://github.com/haricbravlin7/fixrelay), I explored how Stellar smart contracts can reward both open-source contributors and independent reviewers.
+With [FixRelay](https://github.com/haricbravlin7/fixrelay), I explored how Stellar smart contracts can reward both open-source contributors and independent reviewers. Through [NoticeDiff](https://github.com/haricbravlin7/noticediff), I explored local OCR and reliable timetable change detection for students.
 
 - **Software Engineering:** Applying programming fundamentals, problem-solving, modular design, and maintainable coding practices.
 - **AI / ML Engineering:** Exploring machine learning, generative AI, LLM APIs, reinforcement learning, and model evaluation.
@@ -269,6 +269,30 @@ FixRelay gives open-source maintainers a way to pay for both a bug fix and its i
 | **Stack** | Stellar testnet, Soroban, Rust, Stellar JavaScript SDK, Node.js |
 | **Hackathon** | Submitted to Stellar Hacks: Full Orbit via DoraHacks |
 | **License** | MIT |
+
+</details>
+
+<details>
+<summary><strong>04. NoticeDiff</strong> · OCR-Powered Timetable Change Detector</summary>
+
+### Project Overview
+
+[**NoticeDiff — Repository**](https://github.com/haricbravlin7/noticediff) · [**Demo**](https://youtu.be/Ym1S_YqoIkc) · [**Devpost**](https://devpost.com/software/noticediff)
+
+NoticeDiff compares old and revised college timetable screenshots and highlights changes for a selected course and section. Local Tesseract OCR extracts editable text; the Python comparison engine flags missing or unreadable details instead of guessing cancellations.
+
+### Engineering Highlights
+
+- Detects time and room changes while ignoring mere row reordering.
+- Flags cropped or ambiguous details for review.
+- Eight logic tests and one real OCR integration test passed using fictional timetable fixtures.
+- Project direction and demo guided by me, with AI-assisted implementation and testing.
+
+| Attribute | Details |
+|:---|:---|
+| **Stack** | Python, Tesseract OCR, HTML, CSS, JavaScript |
+| **Hackathon** | Submitted to Cosmo Hacks 2026 (College/University division) |
+| **Privacy** | Screenshot processing stays local |
 
 </details>
 
